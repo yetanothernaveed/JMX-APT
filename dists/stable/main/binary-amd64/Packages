@@ -1,6 +1,23 @@
 Package: jmxremote
 Priority: optional
 Section: utils
+Installed-Size: 5761
+Maintainer: Sayeedur Rahman (yetanothernaveed)
+Architecture: amd64
+Version: 26.12.1
+Depends: libc6, libstdc++6
+Filename: pool/main/j/jmxremote/jmxremote_26.12.1_amd64.deb
+Size: 1972938
+MD5sum: 2fe1b42321892d547319f64d9e228b5c
+SHA1: 3c9c7c7763b1e695cfc8c311eae77b59e283a388
+SHA256: df8abc63f64f590e72fa0d7a0eedea3e1bd2905e8d7d1463e2166f71a43f88ed
+SHA512: 578bfcbaf013a3fbcc35567dcbb5b183349bf7471b38bd5e2155cd932a44ed24ba35387994265bc0248cd62c1800ca63783e484e7a0ae11f1d3e5d542ac0daf2
+Description: JMX CLI and JMX Daemon package
+Homepage: https://github.com/yetanothernaveed/JMX-APT
+
+Package: jmxremote
+Priority: optional
+Section: utils
 Installed-Size: 5584
 Maintainer: Sayeedur Rahman (yetanothernaveed)
 Architecture: amd64
@@ -98,6 +115,23 @@ SHA1: 4cfb118edf49baa1daa13b0fedc0ad68f13a7b70
 SHA256: 3b869cf199861896482143d1cd0fd46d3d7c60284b41aad31c7cbf413cffc9b5
 SHA512: 92d62a09b291885670b450f63670b819cf8142ade54cb9f05691fd58f800b84c4ff0c200fb4791ac1364191a32c7fc70a344945a7e9986aa930dfc688dbe1ae9
 Description: JMX CLI and JMX Daemon package
+Homepage: https://github.com/yetanothernaveed/JMX-APT
+
+Package: jmxsetup
+Priority: optional
+Section: admin
+Installed-Size: 32703
+Maintainer: Sayeedur Rahman (yetanothernaveed)
+Architecture: amd64
+Version: 26.12.1
+Depends: adduser, apt, bash, ca-certificates, coreutils, curl, debianutils, dpkg, findutils, gawk, gnupg, grep, passwd, psmisc, sed, systemd, util-linux
+Filename: pool/main/j/jmxsetup/jmxsetup_26.12.1_amd64.deb
+Size: 33441450
+MD5sum: 26609ecad468d234bab7796be1ebf20e
+SHA1: f5999e76ffb1093c440433a9f7e479ab56023b7e
+SHA256: 6baf679eebafac69c151b3ff17c4eceea78c03e149b8effb59950d24b7385edb
+SHA512: 7403ee408ca3745dbed928c6048e428160c2535f254630ecddb29249d410501649e9b4b4f646314e39edef898dbbbd71c4307d8d71154b0b5006dd3f77acce66
+Description: JMX kiosk provisioning, update timer, and jmxd configuration CLI
 Homepage: https://github.com/yetanothernaveed/JMX-APT
 
 Package: jmxsetup
