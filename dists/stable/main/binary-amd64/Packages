@@ -4,6 +4,23 @@ Section: utils
 Installed-Size: 5761
 Maintainer: Sayeedur Rahman (yetanothernaveed)
 Architecture: amd64
+Version: 26.12.3
+Depends: libc6, libstdc++6
+Filename: pool/main/j/jmxremote/jmxremote_26.12.3_amd64.deb
+Size: 1972938
+MD5sum: 8021c023077d51b6904d74d25cf36339
+SHA1: a03e4c70634910a1a72440d87a87c6e923bdb2d6
+SHA256: 61159aec745c05344685de5ff11eb61fc129b022ae5e5b84c96809e7eb9a2788
+SHA512: 70bc6cd5f4fa43fe319e2e0eb1ae6fd294633ffde2588dc573f86d47806984c2917f64d0e0ba6d348780a46fb3dd82e4ba12ea170dd11cf3c31c05c5d224ab80
+Description: JMX CLI and JMX Daemon package
+Homepage: https://github.com/yetanothernaveed/JMX-APT
+
+Package: jmxremote
+Priority: optional
+Section: utils
+Installed-Size: 5761
+Maintainer: Sayeedur Rahman (yetanothernaveed)
+Architecture: amd64
 Version: 26.12.2
 Depends: libc6, libstdc++6
 Filename: pool/main/j/jmxremote/jmxremote_26.12.2_amd64.deb
@@ -132,6 +149,23 @@ SHA1: 4cfb118edf49baa1daa13b0fedc0ad68f13a7b70
 SHA256: 3b869cf199861896482143d1cd0fd46d3d7c60284b41aad31c7cbf413cffc9b5
 SHA512: 92d62a09b291885670b450f63670b819cf8142ade54cb9f05691fd58f800b84c4ff0c200fb4791ac1364191a32c7fc70a344945a7e9986aa930dfc688dbe1ae9
 Description: JMX CLI and JMX Daemon package
+Homepage: https://github.com/yetanothernaveed/JMX-APT
+
+Package: jmxsetup
+Priority: optional
+Section: admin
+Installed-Size: 32710
+Maintainer: Sayeedur Rahman (yetanothernaveed)
+Architecture: amd64
+Version: 26.12.3
+Depends: adduser, apt, bash, ca-certificates, coreutils, curl, debianutils, dpkg, findutils, gawk, gnupg, grep, passwd, psmisc, sed, systemd, util-linux
+Filename: pool/main/j/jmxsetup/jmxsetup_26.12.3_amd64.deb
+Size: 33447902
+MD5sum: cfd6757963191c1ed763bcf8efaa7b5d
+SHA1: 4692b788fb80c29b072b470b10fa3a4ba82a47f8
+SHA256: 29e08a19b51f799e3d76ae7423ed167067c5474f78fa6f69024b43be1ec49729
+SHA512: 7c3c794ca4338239c58861806d194c5b5894337d1acc4c65ccc998de45a9fe13e27018755fafef47aadf1d9a7e4e4714ea0cb24ac4f7a96449fc1245ce12fd33
+Description: JMX kiosk provisioning, update timer, and jmxd configuration CLI
 Homepage: https://github.com/yetanothernaveed/JMX-APT
 
 Package: jmxsetup
